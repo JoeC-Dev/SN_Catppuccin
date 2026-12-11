@@ -10,13 +10,14 @@ A dark [Catppuccin Macchiato](https://github.com/catppuccin/catppuccin) theme fo
 4. Paste:
 
 ```text
-https://listed.to/p/YlSoqodpsm
+https://cdn.jsdelivr.net/gh/JoeC-Dev/SN_Catppuccin@refs/heads/macchiato/macchiato.json
 ```
 
 ## Repository Contents
 
 - `main.css` — the theme stylesheet used by Standard Notes (`sn.main` in `package.json`).
 - `package.json` — extension metadata (name, version, repository).
+- `Macchiato.json` — json file to import into Standard Notes
 
 ## Catppuccin Macchiato Palette
 
