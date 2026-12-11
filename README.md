@@ -17,6 +17,7 @@ https://raw.githubusercontent.com/JoeC-Dev/SN_Catppuccin/refs/heads/mocha/mocha.
 
 - `main.css` — the theme stylesheet used by Standard Notes (`sn.main` in `package.json`).
 - `package.json` — extension metadata (name, version, repository).
+- `mocha.json` — json file to import into Standard Notes
 
 ## Catppuccin Mocha Palette
 
