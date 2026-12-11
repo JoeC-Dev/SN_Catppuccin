@@ -1,0 +1,23 @@
+---
+metatype: json
+---
+
+{
+  "identifier": "catppuccin.mocha-theme",
+  "name": "Catppuccin Mocha",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "version": "1.0.9",
+  "description": "Catppuccin Mocha theme for Standard Notes.",
+  "url": "https://cdn.jsdelivr.net/gh/JoeC-Dev/SN-catppuccin-mocha@1.0.9 /main.css",
+  "download_url": "https://github.com/JoeC-Dev/SN-catppuccin-mocha/archive/refs/tags/1.0.9.zip",
+  "marketing_url": "https://github.com/JoeC-Dev/SN-catppuccin-mocha",
+  "latest_url": "https://listed.to/p/y3SJQstFfx",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#1e1e2e",
+    "foreground_color": "#cba6f7",
+    "border_color": "#cba6f7"
+  },
+  "statusBar" : "dark-content"
+}
