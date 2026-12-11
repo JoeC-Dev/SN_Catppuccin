@@ -10,13 +10,14 @@ A dark [Catppuccin Frappe](https://github.com/catppuccin/catppuccin) theme for [
 4. Paste:
 
 ```text
-https://listed.to/p/UUkKZTIFaL
+https://cdn.jsdelivr.net/gh/JoeC-Dev/SN_Catppuccin@refs/heads/frappe/frappe.json
 ```
 
 ## Repository Contents
 
 - `main.css` — the theme stylesheet used by Standard Notes (`sn.main` in `package.json`).
 - `package.json` — extension metadata (name, version, repository).
+- `frappe.json` — json file to import into Standard Notes
 
 ## Catppuccin Frappe Palette
 
