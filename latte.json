@@ -1,0 +1,18 @@
+{
+  "identifier": "catppuccin.latte-theme",
+  "name": "Catppuccin Latte",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "version": "1.0.0",
+  "description": "Catppuccin Latte theme for Standard Notes.",
+  "url": "https://cdn.jsdelivr.net/gh/JoeC-Dev/SN-catppuccin-latte@1.0.0/main.css",
+  "download_url": "https://github.com/JoeC-Dev/SN-catppuccin-latte/archive/refs/tags/1.0.0.zip",
+  "marketing_url": "https://github.com/JoeC-Dev/SN-catppuccin-latte",
+  "latest_url": "https://listed.to/p/UMyYyT0LgA",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#eff1f5",
+    "foreground_color": "#8839ef",
+    "border_color": "#8839ef"
+  }
+}
