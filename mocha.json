@@ -3,10 +3,10 @@
   "name": "Catppuccin Mocha",
   "content_type": "SN|Theme",
   "area": "themes",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Catppuccin Mocha theme for Standard Notes.",
   "url": "https://cdn.jsdelivr.net/gh/JoeC-Dev/SN_Catppuccin@mocha/main.css",
-  "download_url": "https://github.com/JoeC-Dev/SN_Catppuccin/archive/refs/tags/1.0.1.zip",
+  "download_url": "https://github.com/JoeC-Dev/SN_Catppuccin/archive/refs/tags/1.0.2.zip",
   "marketing_url": "https://github.com/JoeC-Dev/SN_Catppuccin/tree/mocha",
   "latest_url": "https://raw.githubusercontent.com/JoeC-Dev/SN_Catppuccin/refs/heads/mocha/mocha.json",
   "dock_icon": {
