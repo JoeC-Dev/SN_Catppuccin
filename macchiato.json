@@ -1,0 +1,19 @@
+{
+  "identifier": "catppuccin.macchiato-theme",
+  "name": "Catppuccin Macchiato",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "version": "1.0.0",
+  "description": "Catppuccin Macchiato theme for Standard Notes.",
+  "url": "https://cdn.jsdelivr.net/gh/JoeC-Dev/SN-catppuccin-macchiato@1.0.0/main.css",
+  "download_url": "https://github.com/JoeC-Dev/SN-catppuccin-macchiato/archive/refs/tags/1.0.0.zip",
+  "marketing_url": "https://github.com/JoeC-Dev/SN-catppuccin-macchiato",
+  "latest_url": "https://listed.to/p/YlSoqodpsm",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#24273a",
+    "foreground_color": "#c6a0f6",
+    "border_color": "#c6a0f6"
+  },
+  "statusBar" : "dark-content"
+}

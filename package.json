@@ -1,0 +1,11 @@
+{
+    "name": "catppuccin-macchiato",
+    "version": "1.0.0",
+    "sn": {
+        "main": "main.css"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/JoeC-Dev/SN-catppuccin-macchiato.git"
+    }
+}
