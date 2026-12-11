@@ -11,7 +11,7 @@ metatype: json
   "description": "Catppuccin Mocha theme for Standard Notes.",
   "url": "https://cdn.jsdelivr.net/gh/JoeC-Dev/SN-catppuccin-mocha@1.0.0 /main.css",
   "download_url": "https://github.com/JoeC-Dev/SN-catppuccin-mocha/archive/refs/tags/1.0.0.zip",
-  "marketing_url": "https://github.com/JoeC-Dev/SN-catppuccin-mocha",
+  "marketing_url": "https://github.com/JoeC-Dev/SN_Catppuccin/tree/mocha",
   "latest_url": "https://raw.githubusercontent.com/JoeC-Dev/SN_Catppuccin/refs/heads/mocha/mocha.json",
   "dock_icon": {
     "type": "circle",
