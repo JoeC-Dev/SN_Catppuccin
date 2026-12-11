@@ -10,7 +10,7 @@ A dark [Catppuccin Mocha](https://github.com/catppuccin/catppuccin) theme for [S
 4. Paste:
 
 ```text
-https://listed.to/p/y3SJQstFfx
+https://raw.githubusercontent.com/JoeC-Dev/SN_Catppuccin/refs/heads/mocha/mocha.json
 ```
 
 ## Repository Contents
