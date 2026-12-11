@@ -1,11 +1,11 @@
 {
-    "name": "catppuccin-mocha",
-    "version": "1.0.3",
+    "name": "catppuccin-frappe",
+    "version": "1.0.0",
     "sn": {
         "main": "main.css"
     },
     "repository": {
         "type": "git",
-        "url": "git://github.com/JoeC-Dev/SN_Catppuccin.git"
+        "url": "git://github.com/JoeC-Dev/SN-catppuccin-frappe.git"
     }
 }

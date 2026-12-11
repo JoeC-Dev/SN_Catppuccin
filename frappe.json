@@ -1,0 +1,19 @@
+{
+  "identifier": "catppuccin.frappe-theme",
+  "name": "Catppuccin Frappe",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "version": "1.0.0",
+  "description": "Catppuccin Frappe theme for Standard Notes.",
+  "url": "https://cdn.jsdelivr.net/gh/JoeC-Dev/SN-catppuccin-frappe@1.0.0/main.css",
+  "download_url": "https://github.com/JoeC-Dev/SN-catppuccin-frappe/archive/refs/tags/1.0.0.zip",
+  "marketing_url": "https://github.com/JoeC-Dev/SN-catppuccin-frappe",
+  "latest_url": "https://listed.to/p/UUkKZTIFaL",
+  "dock_icon": {
+     "type": "circle",
+     "background_color": "#303446",
+     "foreground_color": "#ca9ee6",
+     "border_color": "#ca9ee6"
+  },
+  "statusBar" : "dark-content"
+}
