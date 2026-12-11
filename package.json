@@ -1,11 +1,11 @@
 {
     "name": "catppuccin-latte",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "sn": {
         "main": "main.css"
     },
     "repository": {
         "type": "git",
-        "url": "git://github.com/JoeC-Dev/SN-catppuccin-latte.git"
+        "url": "git://github.com/JoeC-Dev/SN_Catppuccin.git"
     }
 }
