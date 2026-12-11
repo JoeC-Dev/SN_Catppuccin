@@ -10,13 +10,14 @@ A light [Catppuccin Latte](https://github.com/catppuccin/catppuccin) theme for [
 4. Paste:
 
 ```text
-https://listed.to/p/UMyYyT0LgA
+https://cdn.jsdelivr.net/gh/JoeC-Dev/SN_Catppuccin@refs/heads/latte/latte.json
 ```
 
 ## Repository Contents
 
 - `main.css` — the theme stylesheet used by Standard Notes (`sn.main` in `package.json`).
 - `package.json` — extension metadata (name, version, repository).
+- `latte.json` — json file to import into Standard Notes
 
 ## Catppuccin Latte Palette
 
