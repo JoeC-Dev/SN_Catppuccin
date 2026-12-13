@@ -4,11 +4,6 @@ A dark [Catppuccin Macchiato](https://github.com/catppuccin/catppuccin) theme fo
 
 ## Install in Standard Notes
 
-1. Open Standard Notes.
-2. Go to **Preferences → Appearance**.
-3. Under **Themes**, choose **Import from URL**.
-4. Paste:
-
 ```text
 https://cdn.jsdelivr.net/gh/JoeC-Dev/SN_Catppuccin@refs/heads/macchiato/macchiato.json
 ```
