@@ -36,7 +36,7 @@
 
 ## Usage
 
-1. Copy the link of the flavor of your choice.
+1. Copy the link of the flavor of your choice listed on the README under the flavor's branch.
 2. Open the app and go to **Preferences** > **Plugins** > **Paste Link**.
 3. Select the imported theme.
 
