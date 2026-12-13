@@ -48,7 +48,7 @@
 
 ## 💝 Thanks to
 
-- [Human](https://github.com/catppuccin)
+- [Catppuccin](https://github.com/catppuccin)
 
 &nbsp;
 
