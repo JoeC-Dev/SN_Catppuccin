@@ -36,15 +36,15 @@
 
 ## Usage
 
-1. Download the flavor of your choice.
-2. Open the app and go to **Preferences** > **Appearance** > **Import theme**.
-3. Select the downloaded flavor file.
+1. Copy the link of the flavor of your choice.
+2. Open the app and go to **Preferences** > **Plugins** > **Paste Link**.
+3. Select the imported theme.
 
 <!-- The FAQ section is optional. Remove if needed.-->
 ## 🙋 FAQ
 
-- Q: **_"How can I do X?"_**\
-  A: ...
+- Q: **_"Theme is failing to import on web client?"_**\
+  A: Unfortunately, themes seem to only import when using a downloaded client of SN. Once the theme is imported, they will be synced to your web client. There isn't a work around for this that I've been able to find. 
 
 ## 💝 Thanks to
 
